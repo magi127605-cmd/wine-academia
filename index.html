@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Academia - ワインスクールを超える学び</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="大人のためのワイン学習サイト。体系的に学んで真のワイン中級者を目指しましょう。選択力、表現力、探求力、説明力を身につけます。">
+    <meta name="keywords" content="ワイン,学習,スクール,中級者,ぶどう品種,産地,テイスティング,ペアリング">
+    <meta name="author" content="Wine Academia">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wine-academia.netlify.app/">
+    <meta property="og:title" content="Wine Academia - ワインスクールを超える学び">
+    <meta property="og:description" content="知的好奇心を満たす、大人のためのワイン教科書。体系的に学んで、真の「ワイン中級者」を目指しましょう。">
+    <meta property="og:image" content="https://wine-academia.netlify.app/og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://wine-academia.netlify.app/">
+    <meta property="twitter:title" content="Wine Academia - ワインスクールを超える学び">
+    <meta property="twitter:description" content="知的好奇心を満たす、大人のためのワイン教科書。体系的に学んで、真の「ワイン中級者」を目指しましょう。">
+    <meta property="twitter:image" content="https://wine-academia.netlify.app/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Wine Academia</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">ホーム</a></li>
+                <li><a href="#goals">学習目標</a></li>
+                <li><a href="#features">特徴</a></li>
+                <li><a href="#curriculum">カリキュラム</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    ワインスクールを超える学びを、<br>
+                    <span class="highlight">あなたの手の中に。</span>
+                </h1>
+                <p class="hero-subtitle">
+                    知的好奇心を満たす、大人のためのワイン教科書。<br>
+                    体系的に学んで、真の「ワイン中級者」を目指しましょう。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-primary">無料で始める</a>
+                    <a href="#curriculum" class="btn-secondary">カリキュラムを見る</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="wine-glass-animation">
+                    <i class="fas fa-wine-glass-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Learning Goals Section -->
+    <section id="goals" class="section">
+        <div class="container">
+            <h2 class="section-title">学習目標</h2>
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="goal-title">選択力</h3>
+                    <p class="goal-description">
+                        自分の好みや予算、シーンに合ったワインを選べるようになります。
+                        レストランやワインショップで自信を持ってワインを選べるようになります。
+                    </p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="goal-title">表現力</h3>
+                    <p class="goal-description">
+                        ワインの味わいを的確に表現できるようになります。
+                        友人や家族とワインについて楽しく語り合えるようになります。
+                    </p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="goal-title">探求力</h3>
+                    <p class="goal-description">
+                        新しいワインや産地への興味が広がります。
+                        ワインを通じて世界の文化や歴史を学べます。
+                    </p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="goal-title">説明力</h3>
+                    <p class="goal-description">
+                        ワインの特徴や背景を分かりやすく説明できるようになります。
+                        ビジネスシーンでもワインについて話せるようになります。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section id="features" class="section" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">なぜWine Academiaなのか？</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3 class="feature-title">明確な学習ロードマップ</h3>
+                    <p class="feature-description">
+                        初心者から中級者まで、段階的に学べる体系的なカリキュラム。
+                        何を学べば良いか迷うことがありません。
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-question-circle"></i>
+                    </div>
+                    <h3 class="feature-title">「なぜ？」を大切にする</h3>
+                    <p class="feature-description">
+                        単なる知識の暗記ではなく、理由や背景を理解することで、
+                        本当の意味でワインを理解できるようになります。
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="feature-title">ストーリーで学ぶ</h3>
+                    <p class="feature-description">
+                        ワインの歴史や文化、作り手の想いを交えたストーリーで、
+                        記憶に残りやすい学習体験を提供します。
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3 class="feature-title">コストパフォーマンス</h3>
+                    <p class="feature-description">
+                        高額なワインスクールに通わなくても、
+                        質の高い学習コンテンツを提供します。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Curriculum Section -->
+    <section id="curriculum" class="section">
+        <div class="container">
+            <h2 class="section-title">カリキュラム</h2>
+            <div class="curriculum-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>第1章：ワインの基本用語</h3>
+                        <p>テロワール、ボディ、タンニンなど、ワインを理解するための基本用語を学びます。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>第2章：主要ぶどう品種</h3>
+                        <p>シャルドネ、カベルネ・ソーヴィニヨン、ピノ・ノワールなど、世界の主要品種を詳しく解説。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>第3章：世界のワイン産地</h3>
+                        <p>フランス、イタリア、スペインなど、主要産地の特徴と歴史を学びます。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>第4章：テイスティング技法</h3>
+                        <p>見る、嗅ぐ、味わう。プロのテイスティング技法を身につけます。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>第5章：フードペアリング</h3>
+                        <p>ワインと料理の相性を理解し、完璧なペアリングを実現します。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="section cta-section">
+        <div class="container">
+            <h2 class="cta-title">今すぐ始めませんか？</h2>
+            <p class="cta-description">
+                無料でワインの世界への第一歩を踏み出しましょう。<br>
+                あなたのワインライフが変わる瞬間をお届けします。
+            </p>
+            
+            <!-- Netlify Form -->
+            <form name="contact" method="POST" data-netlify="true" class="contact-form">
+                <input type="hidden" name="form-name" value="contact" />
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="お名前" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="メールアドレス" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="メッセージ（任意）" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">無料で始める</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#home">ホーム</a>
+                <a href="#goals">学習目標</a>
+                <a href="#features">特徴</a>
+                <a href="#curriculum">カリキュラム</a>
+                <a href="#contact">お問い合わせ</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wine Academia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    
+    <!-- Netlify Form Handling -->
+    <script>
+        // Netlify form handling
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('form[name="contact"]');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    // Form submission is handled by Netlify
+                    console.log('Form submitted to Netlify');
+                });
+            }
+        });
+    </script>
+</body>
+</html> 
